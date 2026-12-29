@@ -22,4 +22,4 @@ ESP32, LED, resistor, push button (simulated in Wokwi)
 Open the project in Wokwi, press Play, then press the button to change modes.
 
 Wokwi link: <https://wokwi.com/projects/484738243989044225>
-Demo video: <add link>
+Demo video: <https://youtu.be/MNJR4Hju9Jk>
